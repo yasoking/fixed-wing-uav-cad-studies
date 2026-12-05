@@ -16,7 +16,7 @@ The project focuses on complex aircraft geometry modeling and the development of
 
 ## Current CAD Model
 
-![TB3-Inspired CAD Model](images/tb3-development-preview.png)
+![TB3-Inspired CAD Model](Images/tb3-development-preview.png)
 
 *Current development preview — work in progress.*
 
